@@ -1,0 +1,13 @@
+KHOÁ TẬP TRUNG - ỨNG DỤNG CÀI ĐƯỢC (PWA)
+
+Cài lên điện thoại:
+1. Đưa cả thư mục này lên một trang có HTTPS (Netlify Drop, GitHub Pages, Vercel...).
+2. Mở trang đó trên điện thoại.
+   - Android (Chrome): menu ⋮ > Cài đặt ứng dụng.
+   - iPhone (Safari): nút Chia sẻ > Thêm vào Màn hình chính.
+3. Ứng dụng mở toàn màn hình, có icon riêng và dùng được khi không có mạng.
+
+Lưu ý: mở trực tiếp file index.html vẫn chạy như một trang web, nhưng không cài được.
+Ứng dụng không chặn được app khác. Hãy bật Không làm phiền / Chế độ Tập trung của điện thoại.
+
+Thư mục icons/ chứa icon 512, 192, maskable (Android), apple-touch-icon (iPhone) và favicon.
